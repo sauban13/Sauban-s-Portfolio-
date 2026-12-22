@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 480" width="768" height="480">
+  <rect width="768" height="480" fill="#dff0e6"/>
+  <rect x="64" y="54" width="650" height="382" rx="22" fill="#23252a"/>
+  <rect x="54" y="44" width="650" height="382" rx="22" fill="#fbf9f4" stroke="#23252a" stroke-width="4"/>
+  <!-- Top Green Header -->
+  <path d="M54 66 Q54 44 76 44 H682 Q704 44 704 66 V100 H54 Z" fill="#22744a" stroke="#23252a" stroke-width="4"/>
+  <text x="86" y="79" font-family="Arial Black, sans-serif" font-size="19" fill="#fbf9f4">Certificate Verification System · RVSCET</text>
+  <!-- Certificate Frame -->
+  <rect x="108" y="128" width="540" height="264" rx="14" fill="#f2eee5" stroke="#23252a" stroke-width="4"/>
+  <rect x="122" y="142" width="512" height="236" rx="8" fill="#fbf9f4" stroke="#edb32a" stroke-width="4" stroke-dasharray="12 6"/>
+  <text x="378" y="186" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="22" fill="#1e5ba8">DIGITAL CERTIFICATE</text>
+  <rect x="242" y="206" width="272" height="12" rx="6" fill="#23252a"/>
+  <rect x="278" y="230" width="200" height="10" rx="5" fill="#9ea3aa"/>
+  <rect x="256" y="252" width="244" height="10" rx="5" fill="#9ea3aa"/>
+  <!-- Verified Badge -->
+  <g transform="translate(534 294)">
+    <circle cx="0" cy="0" r="46" fill="#22744a" stroke="#23252a" stroke-width="4"/>
+    <path d="M-18 2 L-4 16 L20 -12" fill="none" stroke="#fbf9f4" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- Ribbon -->
+  <polygon points="514,334 504,376 524,364 536,376 534,334" fill="#edb32a" stroke="#23252a" stroke-width="2.5"/>
+  <!-- QR block -->
+  <rect x="148" y="276" width="76" height="76" rx="8" fill="#fbf9f4" stroke="#23252a" stroke-width="3"/>
+  <rect x="160" y="288" width="20" height="20" fill="#23252a"/>
+  <rect x="192" y="288" width="20" height="20" fill="#1e5ba8"/>
+  <rect x="160" y="320" width="20" height="20" fill="#1e5ba8"/>
+  <rect x="192" y="320" width="20" height="20" fill="#23252a"/>
+  <rect x="248" y="302" width="184" height="36" rx="18" fill="#22744a" stroke="#23252a" stroke-width="3"/>
+  <text x="340" y="325" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="13" fill="#fbf9f4">VERIFIED ON FIREBASE</text>
+</svg>

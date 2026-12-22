@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 480" width="768" height="480">
+  <rect width="768" height="480" fill="#fae6d2"/>
+  <rect x="64" y="54" width="650" height="382" rx="22" fill="#23252a"/>
+  <rect x="54" y="44" width="650" height="382" rx="22" fill="#fbf9f4" stroke="#23252a" stroke-width="4"/>
+  <path d="M54 66 Q54 44 76 44 H682 Q704 44 704 66 V100 H54 Z" fill="#e2661b" stroke="#23252a" stroke-width="4"/>
+  <text x="86" y="79" font-family="Arial Black, sans-serif" font-size="20" fill="#fbf9f4">Java Temperature Converter</text>
+  <g transform="translate(106 146)">
+    <rect width="160" height="220" rx="18" fill="#1e5ba8" stroke="#23252a" stroke-width="3.5"/>
+    <text x="80" y="114" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="42" fill="#fbf9f4">25°C</text>
+    <text x="80" y="160" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="15" font-weight="800" fill="#edb32a">Celsius</text>
+  </g>
+  <g transform="translate(302 146)">
+    <rect width="160" height="220" rx="18" fill="#edb32a" stroke="#23252a" stroke-width="3.5"/>
+    <text x="80" y="114" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="42" fill="#23252a">77°F</text>
+    <text x="80" y="160" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="15" font-weight="800" fill="#23252a">Fahrenheit</text>
+  </g>
+  <g transform="translate(498 146)">
+    <rect width="160" height="220" rx="18" fill="#22744a" stroke="#23252a" stroke-width="3.5"/>
+    <text x="80" y="114" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="36" fill="#fbf9f4">298K</text>
+    <text x="80" y="160" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="15" font-weight="800" fill="#fbf9f4">Kelvin</text>
+  </g>
+</svg>

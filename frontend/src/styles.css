@@ -1,0 +1,217 @@
+:root {
+  /* Exact palette & design tokens matching alessiobiscotto.com/en/ */
+  --m-carta: #f2eee5;
+  --face: #fbf9f4;
+  --m-grafite: #23252a;
+  --ink: #23252a;
+  --ink2: #595c63;
+  --m-giallo: #edb32a;
+  --m-blu: #1e5ba8;
+  --m-blu-scuro: #0f3a73;
+  --m-arancio: #e2661b;
+  --acc-e: #9a3f0c;
+  --m-verde: #22744a;
+  --m-rosso: #c9342b;
+
+  --m-titolo: "Arial Black", "Segoe UI Black", "Helvetica Neue", system-ui, sans-serif;
+  --m-testo: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", sans-serif;
+
+  --m-bordo: 3px solid var(--m-grafite);
+  --m-ombra: 4px 5px 0 var(--m-grafite);
+  --m-ombra-su: 5px 6px 0 var(--m-grafite);
+  --m-ombra-giu: 1px 1px 0 var(--m-grafite);
+  --m-ombra-card: 7px 8px 0 var(--m-grafite);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: var(--m-carta);
+  color: var(--ink);
+  font-family: var(--m-testo);
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button, input, select, textarea {
+  font-family: inherit;
+}
+
+/* Neobrutalist sticker surface (.adesivo) */
+.adesivo {
+  background: var(--m-carta);
+  color: var(--m-grafite);
+  border: var(--m-bordo);
+  border-radius: 14px;
+  box-shadow: var(--m-ombra);
+  transition: transform 0.14s ease, box-shadow 0.14s ease, background-color 0.14s ease;
+}
+
+button.adesivo, a.adesivo, summary.adesivo {
+  cursor: pointer;
+}
+
+button.adesivo:hover, a.adesivo:hover, summary.adesivo:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: var(--m-ombra-su);
+}
+
+button.adesivo:active, a.adesivo:active, summary.adesivo:active {
+  transform: translate(3px, 4px);
+  box-shadow: var(--m-ombra-giu);
+}
+
+/* Pill / chip badges */
+.pillola {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border: 2px solid var(--m-grafite);
+  border-radius: 999px;
+  background: var(--face);
+  color: var(--m-grafite);
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.15;
+  white-space: nowrap;
+}
+
+.pillola-gialla {
+  background: var(--m-giallo);
+}
+
+.pillola-blu {
+  background: var(--m-blu);
+  color: var(--face);
+}
+
+.pillola-verde {
+  background: var(--m-verde);
+  color: var(--face);
+}
+
+.pillola-arancio {
+  background: var(--m-arancio);
+  color: var(--face);
+}
+
+.pillola-scura {
+  background: var(--m-grafite);
+  color: var(--face);
+}
+
+/* Extruded outlined hero title */
+.hero-titolo {
+  margin: 0;
+  font-family: var(--m-titolo);
+  font-weight: 900;
+  font-size: clamp(38px, 8.2vw, 76px);
+  line-height: 0.94;
+  letter-spacing: -0.04em;
+  color: var(--m-carta);
+  -webkit-text-stroke: 6px var(--m-grafite);
+  paint-order: stroke fill;
+  text-shadow: 4px 5px 0 var(--m-grafite), 5px 6px 0 var(--m-grafite);
+}
+
+/* Primary giant CTA (.salpa) */
+.salpa {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  padding: 13px 28px 13px 16px;
+  border: 3.5px solid var(--m-grafite);
+  border-radius: 999px;
+  background: var(--m-giallo);
+  color: var(--m-grafite);
+  font-family: var(--m-titolo);
+  font-weight: 900;
+  font-size: clamp(18px, 2.5vw, 22px);
+  letter-spacing: -0.02em;
+  box-shadow: 6px 8px 0 var(--m-grafite);
+  cursor: pointer;
+  transition: transform 0.16s ease, box-shadow 0.16s ease;
+}
+
+.salpa:hover {
+  transform: translate(-2px, -3px) rotate(-1deg);
+  box-shadow: 8px 11px 0 var(--m-grafite);
+}
+
+.salpa:active {
+  transform: translate(3px, 4px);
+  box-shadow: 2px 3px 0 var(--m-grafite);
+}
+
+.salpa-icona {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--m-blu);
+  color: var(--face);
+  border: 3px solid var(--m-grafite);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+/* Hero container */
+.partenza-bg {
+  background: linear-gradient(180deg, #a9d7e4 0%, #cbe5e5 55%, #f2d7a8 100%);
+}
+
+/* Keycaps */
+kbd {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 24px;
+  height: 24px;
+  padding: 0 6px;
+  background: var(--face);
+  border: 2px solid var(--m-grafite);
+  border-radius: 6px;
+  box-shadow: 0 2px 0 var(--m-grafite);
+  font-family: var(--m-titolo);
+  font-size: 11px;
+  font-weight: 900;
+  color: var(--m-grafite);
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--m-carta);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--m-grafite);
+  border: 2px solid var(--m-carta);
+  border-radius: 999px;
+}
+
+/* Focus visible */
+:focus-visible {
+  outline: 3px solid var(--m-blu);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

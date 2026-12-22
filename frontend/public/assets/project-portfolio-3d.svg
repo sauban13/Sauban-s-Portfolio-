@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 480" width="768" height="480">
+  <rect width="768" height="480" fill="#f2d7a8"/>
+  <circle cx="670" cy="80" r="56" fill="#e2661b" opacity="0.2"/>
+  <rect x="64" y="54" width="650" height="382" rx="22" fill="#23252a"/>
+  <rect x="54" y="44" width="650" height="382" rx="22" fill="#fbf9f4" stroke="#23252a" stroke-width="4"/>
+  <!-- Top Navy Bar -->
+  <path d="M54 66 Q54 44 76 44 H682 Q704 44 704 66 V100 H54 Z" fill="#23252a"/>
+  <text x="88" y="80" font-family="Arial Black, sans-serif" font-size="20" fill="#edb32a">SAUBAN 3D ARCHIPELAGO</text>
+  <rect x="540" y="58" width="140" height="28" rx="14" fill="#1e5ba8" stroke="#fbf9f4" stroke-width="2"/>
+  <text x="610" y="77" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" font-weight="800" fill="#fbf9f4">Angular + Spring</text>
+  <!-- Ocean + Sky canvas inside -->
+  <rect x="78" y="120" width="602" height="282" rx="16" fill="#a9d7e4" stroke="#23252a" stroke-width="3.5"/>
+  <path d="M78 270 H680 V386 Q680 402 664 402 H94 Q78 402 78 386 Z" fill="#1e5ba8"/>
+  <path d="M78 270 Q180 256 290 272 T500 268 T680 270 V294 H78 Z" fill="#2fb3b4"/>
+  <!-- Island 1 -->
+  <ellipse cx="220" cy="272" rx="84" ry="20" fill="#f2d7a8" stroke="#23252a" stroke-width="3"/>
+  <path d="M168 268 Q220 206 272 268 Z" fill="#4f9a5b" stroke="#23252a" stroke-width="3"/>
+  <rect x="200" y="216" width="40" height="32" rx="4" fill="#fbf9f4" stroke="#23252a" stroke-width="3"/>
+  <polygon points="194,216 220,192 246,216" fill="#e2661b" stroke="#23252a" stroke-width="3"/>
+  <!-- Island 2 -->
+  <ellipse cx="520" cy="278" rx="92" ry="22" fill="#f2d7a8" stroke="#23252a" stroke-width="3"/>
+  <path d="M460 272 Q520 202 580 272 Z" fill="#5fa65a" stroke="#23252a" stroke-width="3"/>
+  <rect x="506" y="192" width="28" height="58" fill="#fbf9f4" stroke="#23252a" stroke-width="3"/>
+  <rect x="500" y="182" width="40" height="14" rx="4" fill="#edb32a" stroke="#23252a" stroke-width="3"/>
+  <!-- Sailboat -->
+  <polygon points="344,322 414,322 400,342 356,342" fill="#1e5ba8" stroke="#23252a" stroke-width="3"/>
+  <polygon points="378,248 378,318 418,318" fill="#e2661b" stroke="#23252a" stroke-width="3"/>
+  <polygon points="378,284 398,284 406,298 378,298" fill="#fbf9f4"/>
+  <!-- Pill Badges -->
+  <rect x="98" y="140" width="160" height="36" rx="18" fill="#edb32a" stroke="#23252a" stroke-width="3"/>
+  <text x="178" y="164" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="13" fill="#23252a">3 Interactive Worlds</text>
+  <circle cx="622" cy="348" r="36" fill="#1e5ba8" stroke="#23252a" stroke-width="3.5"/>
+  <circle cx="622" cy="348" r="18" fill="none" stroke="#fbf9f4" stroke-width="2" opacity="0.7"/>
+  <circle cx="608" cy="336" r="4" fill="#f2d7a8"/>
+  <circle cx="634" cy="342" r="4" fill="#f2d7a8"/>
+  <circle cx="622" cy="348" r="5" fill="#edb32a"/>
+</svg>

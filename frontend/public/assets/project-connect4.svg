@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 480" width="768" height="480">
+  <rect width="768" height="480" fill="#dbe9f7"/>
+  <rect x="64" y="54" width="650" height="382" rx="22" fill="#23252a"/>
+  <rect x="54" y="44" width="650" height="382" rx="22" fill="#fbf9f4" stroke="#23252a" stroke-width="4"/>
+  <path d="M54 66 Q54 44 76 44 H682 Q704 44 704 66 V100 H54 Z" fill="#1e5ba8" stroke="#23252a" stroke-width="4"/>
+  <text x="86" y="79" font-family="Arial Black, sans-serif" font-size="20" fill="#fbf9f4">Connect 4-Dot · PvP &amp; AI Game</text>
+  <!-- Board -->
+  <rect x="190" y="128" width="378" height="266" rx="20" fill="#1e5ba8" stroke="#23252a" stroke-width="4"/>
+  <g transform="translate(226 164)">
+    <!-- Row 1 -->
+    <circle cx="24" cy="24" r="20" fill="#fbf9f4" stroke="#23252a" stroke-width="3"/>
+    <circle cx="84" cy="24" r="20" fill="#fbf9f4" stroke="#23252a" stroke-width="3"/>
+    <circle cx="144" cy="24" r="20" fill="#fbf9f4" stroke="#23252a" stroke-width="3"/>
+    <circle cx="204" cy="24" r="20" fill="#edb32a" stroke="#23252a" stroke-width="3"/>
+    <circle cx="264" cy="24" r="20" fill="#fbf9f4" stroke="#23252a" stroke-width="3"/>
+    <!-- Row 2 -->
+    <circle cx="24" cy="84" r="20" fill="#fbf9f4" stroke="#23252a" stroke-width="3"/>
+    <circle cx="84" cy="84" r="20" fill="#e2661b" stroke="#23252a" stroke-width="3"/>
+    <circle cx="144" cy="84" r="20" fill="#edb32a" stroke="#23252a" stroke-width="3"/>
+    <circle cx="204" cy="84" r="20" fill="#e2661b" stroke="#23252a" stroke-width="3"/>
+    <circle cx="264" cy="84" r="20" fill="#fbf9f4" stroke="#23252a" stroke-width="3"/>
+    <!-- Row 3 -->
+    <circle cx="24" cy="144" r="20" fill="#edb32a" stroke="#23252a" stroke-width="3"/>
+    <circle cx="84" cy="144" r="20" fill="#edb32a" stroke="#23252a" stroke-width="3"/>
+    <circle cx="144" cy="144" r="20" fill="#e2661b" stroke="#23252a" stroke-width="3"/>
+    <circle cx="204" cy="144" r="20" fill="#edb32a" stroke="#23252a" stroke-width="3"/>
+    <circle cx="264" cy="144" r="20" fill="#e2661b" stroke="#23252a" stroke-width="3"/>
+    <!-- Row 4 -->
+    <circle cx="24" cy="204" r="20" fill="#e2661b" stroke="#23252a" stroke-width="3"/>
+    <circle cx="84" cy="204" r="20" fill="#e2661b" stroke="#23252a" stroke-width="3"/>
+    <circle cx="144" cy="204" r="20" fill="#edb32a" stroke="#23252a" stroke-width="3"/>
+    <circle cx="204" cy="204" r="20" fill="#e2661b" stroke="#23252a" stroke-width="3"/>
+    <circle cx="264" cy="204" r="20" fill="#edb32a" stroke="#23252a" stroke-width="3"/>
+    <!-- Diagonal Win Highlight -->
+    <line x1="24" y1="144" x2="204" y2="24" stroke="#fbf9f4" stroke-width="6" stroke-dasharray="8 8" stroke-linecap="round"/>
+  </g>
+</svg>

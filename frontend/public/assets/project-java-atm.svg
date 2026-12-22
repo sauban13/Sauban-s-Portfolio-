@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 480" width="768" height="480">
+  <rect width="768" height="480" fill="#ddeaf6"/>
+  <rect x="64" y="54" width="650" height="382" rx="22" fill="#23252a"/>
+  <rect x="54" y="44" width="650" height="382" rx="22" fill="#fbf9f4" stroke="#23252a" stroke-width="4"/>
+  <path d="M54 66 Q54 44 76 44 H682 Q704 44 704 66 V100 H54 Z" fill="#1e5ba8" stroke="#23252a" stroke-width="4"/>
+  <text x="86" y="79" font-family="Arial Black, sans-serif" font-size="20" fill="#fbf9f4">Core Java · ATM Banking Interface</text>
+  <rect x="148" y="130" width="464" height="260" rx="18" fill="#23252a" stroke="#23252a" stroke-width="4"/>
+  <rect x="172" y="154" width="416" height="148" rx="12" fill="#1b4d3e" stroke="#edb32a" stroke-width="3"/>
+  <text x="200" y="196" font-family="Consolas, monospace" font-size="20" font-weight="700" fill="#edb32a">&gt; WELCOME TO JAVA ATM</text>
+  <text x="200" y="232" font-family="Consolas, monospace" font-size="16" fill="#fbf9f4">1. Withdraw   2. Deposit</text>
+  <text x="200" y="264" font-family="Consolas, monospace" font-size="16" fill="#fbf9f4">3. Transfer   4. History</text>
+  <rect x="172" y="324" width="128" height="40" rx="10" fill="#edb32a"/>
+  <text x="236" y="350" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="13" fill="#23252a">PIN OK</text>
+  <rect x="316" y="324" width="128" height="40" rx="10" fill="#22744a"/>
+  <text x="380" y="350" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="13" fill="#fbf9f4">DEPOSIT</text>
+  <rect x="460" y="324" width="128" height="40" rx="10" fill="#e2661b"/>
+  <text x="524" y="350" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="13" fill="#fbf9f4">RECEIPT</text>
+</svg>

@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320" role="img" aria-label="Illustrated avatar of Sauban Adil Khan">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a9d7e4"/>
+      <stop offset="58%" stop-color="#cbe5e5"/>
+      <stop offset="100%" stop-color="#f2d7a8"/>
+    </linearGradient>
+    <clipPath id="badgeClip">
+      <rect x="14" y="14" width="292" height="292" rx="44"/>
+    </clipPath>
+    <pattern id="navyPlaid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <rect width="26" height="26" fill="#273c57"/>
+      <path d="M0 13 H26 M13 0 V26" stroke="#e9d89c" stroke-width="1.35" stroke-opacity="0.78"/>
+    </pattern>
+  </defs>
+
+  <!-- Sticker outer shadow -->
+  <rect x="20" y="21" width="292" height="292" rx="44" fill="#23252a"/>
+
+  <g clip-path="url(#badgeClip)">
+    <!-- Sky background -->
+    <rect x="14" y="14" width="292" height="292" fill="url(#sky)"/>
+    <circle cx="246" cy="76" r="34" fill="#f9e39e" stroke="#23252a" stroke-width="3"/>
+    <!-- Stylized clouds -->
+    <g fill="#fbf9f4" stroke="#23252a" stroke-width="2.5">
+      <path d="M40 84 Q40 68 58 68 Q68 54 88 60 Q106 58 110 74 Q122 76 120 88 Z"/>
+      <path d="M206 130 Q208 118 224 118 Q236 108 252 114 Q266 116 266 130 Z"/>
+    </g>
+    <!-- Gentle sea horizon -->
+    <path d="M14 236 Q90 226 160 236 T306 234 L306 306 L14 306 Z" fill="#2fb3b4" stroke="#23252a" stroke-width="3"/>
+    <path d="M14 252 Q95 244 176 254 T306 250 L306 306 L14 306 Z" fill="#1e5ba8" opacity="0.55"/>
+
+    <!-- Back hair volume (medium-length nape) -->
+    <path d="M92 146 C82 178, 86 206, 102 220 C112 228, 128 224, 134 210 L186 210 C192 224, 210 226, 218 214 C232 194, 232 162, 224 138 Z"
+          fill="#222328" stroke="#23252a" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Navy windowpane check shirt shoulders & torso -->
+    <path d="M58 310 C64 250, 104 226, 160 226 C216 226, 256 250, 262 310 Z"
+          fill="url(#navyPlaid)" stroke="#23252a" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Shirt center placket -->
+    <path d="M153 236 L167 236 L167 308 L153 308 Z" fill="#21344d" stroke="#23252a" stroke-width="2.5"/>
+    <circle cx="160" cy="256" r="3" fill="#fbf9f4" stroke="#23252a" stroke-width="1.5"/>
+    <circle cx="160" cy="282" r="3" fill="#fbf9f4" stroke="#23252a" stroke-width="1.5"/>
+
+    <!-- Neck -->
+    <path d="M138 198 L138 232 C138 242, 182 242, 182 232 L182 198 Z"
+          fill="#d9a176" stroke="#23252a" stroke-width="4"/>
+    <path d="M138 202 Q160 224 182 202 Z" fill="#b97d54" opacity="0.45"/>
+
+    <!-- Shirt collar -->
+    <path d="M136 224 L118 240 L146 254 L158 238 Z" fill="url(#navyPlaid)" stroke="#23252a" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M184 224 L202 240 L174 254 L162 238 Z" fill="url(#navyPlaid)" stroke="#23252a" stroke-width="3.5" stroke-linejoin="round"/>
+
+    <!-- Ears -->
+    <ellipse cx="101" cy="150" rx="11" ry="16" fill="#d9a176" stroke="#23252a" stroke-width="4"/>
+    <ellipse cx="219" cy="150" rx="11" ry="16" fill="#d9a176" stroke="#23252a" stroke-width="4"/>
+    <path d="M101 144 Q106 150 101 157" fill="none" stroke="#a66f46" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M219 144 Q214 150 219 157" fill="none" stroke="#a66f46" stroke-width="2.5" stroke-linecap="round"/>
+
+    <!-- Head / Face -->
+    <path d="M104 128 C104 82, 216 82, 216 128 C216 164, 210 198, 180 214 C168 220, 152 220, 140 214 C110 198, 104 164, 104 128 Z"
+          fill="#e2aa7f" stroke="#23252a" stroke-width="4.5"/>
+
+    <!-- Subtle rosy cheeks -->
+    <ellipse cx="126" cy="166" rx="10" ry="5.5" fill="#e28769" opacity="0.3"/>
+    <ellipse cx="194" cy="166" rx="10" ry="5.5" fill="#e28769" opacity="0.3"/>
+
+    <!-- Trimmed jawline beard -->
+    <path d="M107 166 C109 194, 128 214, 160 218 C192 214, 211 194, 213 166 C206 178, 198 192, 184 198 C174 202, 169 196, 160 196 C151 196, 146 202, 136 198 C122 192, 114 178, 107 166 Z"
+          fill="#26252b" stroke="#23252a" stroke-width="2" stroke-linejoin="round"/>
+    <!-- Subtle chin highlight / soul patch shaping -->
+    <path d="M144 193 Q160 199 176 193 Q170 207 160 209 Q150 207 144 193 Z" fill="#26252b"/>
+    <!-- Light mustache -->
+    <path d="M142 178 Q153 171 160 176 Q167 171 178 178 Q169 181 160 179 Q151 181 142 178 Z" fill="#2d2c33"/>
+
+    <!-- Warm confident smile -->
+    <path d="M144 185 Q160 196 176 185" fill="#fbf9f4" stroke="#23252a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Nose -->
+    <path d="M160 144 L156 164 Q160 169 166 164" fill="none" stroke="#a66f46" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Eyebrows -->
+    <path d="M118 128 Q132 121 148 127" fill="none" stroke="#23252a" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M172 127 Q188 121 202 128" fill="none" stroke="#23252a" stroke-width="4.5" stroke-linecap="round"/>
+
+    <!-- Eyes -->
+    <g>
+      <ellipse cx="134" cy="144" rx="8.5" ry="7" fill="#fbf9f4" stroke="#23252a" stroke-width="2.2"/>
+      <circle cx="135" cy="144" r="4.2" fill="#23252a"/>
+      <circle cx="137" cy="142.3" r="1.4" fill="#ffffff"/>
+
+      <ellipse cx="186" cy="144" rx="8.5" ry="7" fill="#fbf9f4" stroke="#23252a" stroke-width="2.2"/>
+      <circle cx="185" cy="144" r="4.2" fill="#23252a"/>
+      <circle cx="187" cy="142.3" r="1.4" fill="#ffffff"/>
+    </g>
+
+    <!-- Black-framed rectangular aviator eyeglasses with silver double bridge -->
+    <g>
+      <rect x="114" y="131" width="38" height="27" rx="8" fill="#a9d7e4" fill-opacity="0.16" stroke="#18191d" stroke-width="4.5"/>
+      <rect x="168" y="131" width="38" height="27" rx="8" fill="#a9d7e4" fill-opacity="0.16" stroke="#18191d" stroke-width="4.5"/>
+      <!-- Double bridge -->
+      <line x1="152" y1="135" x2="168" y2="135" stroke="#18191d" stroke-width="4" stroke-linecap="round"/>
+      <line x1="152" y1="142" x2="168" y2="142" stroke="#9aa3ad" stroke-width="2.5" stroke-linecap="round"/>
+      <!-- Temples -->
+      <line x1="114" y1="139" x2="100" y2="142" stroke="#18191d" stroke-width="4" stroke-linecap="round"/>
+      <line x1="206" y1="139" x2="220" y2="142" stroke="#18191d" stroke-width="4" stroke-linecap="round"/>
+      <!-- Lens glint -->
+      <path d="M120 151 L130 137" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" opacity="0.65"/>
+      <path d="M174 151 L184 137" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" opacity="0.65"/>
+    </g>
+
+    <!-- Medium-length wavy dark hair parted near the middle -->
+    <path d="M97 148
+             C86 116, 98 76, 134 65
+             C152 60, 166 64, 174 68
+             C198 64, 224 84, 226 118
+             C227 132, 224 146, 218 152
+             C214 134, 206 112, 192 98
+             C180 86, 170 84, 160 88
+             C146 96, 132 108, 114 126
+             C106 134, 101 142, 97 148 Z"
+          fill="#26272c" stroke="#23252a" stroke-width="4.5" stroke-linejoin="round"/>
+    <!-- Swept wavy bangs & texture highlights -->
+    <path d="M158 84 C144 96, 130 110, 112 122" fill="none" stroke="#454852" stroke-width="3" stroke-linecap="round"/>
+    <path d="M164 82 C178 90, 194 102, 206 118" fill="none" stroke="#454852" stroke-width="3" stroke-linecap="round"/>
+    <path d="M126 78 C138 72, 148 73, 156 78" fill="none" stroke="#4e525e" stroke-width="2.8" stroke-linecap="round"/>
+    <path d="M174 75 C190 78, 204 90, 212 104" fill="none" stroke="#4e525e" stroke-width="2.8" stroke-linecap="round"/>
+    <!-- Wispy framing strands -->
+    <path d="M160 88 Q149 102 142 114" fill="none" stroke="#23252a" stroke-width="4" stroke-linecap="round"/>
+    <path d="M164 87 Q174 100 180 112" fill="none" stroke="#23252a" stroke-width="3.5" stroke-linecap="round"/>
+
+    <!-- Subtle yellow badge sparkle -->
+    <g transform="translate(56 206)">
+      <circle cx="0" cy="0" r="18" fill="#edb32a" stroke="#23252a" stroke-width="3.5"/>
+      <text x="0" y="6" text-anchor="middle" font-family="Arial Black, Segoe UI Black, sans-serif" font-size="14" font-weight="900" fill="#23252a">13</text>
+    </g>
+  </g>
+
+  <!-- Sticker outer frame -->
+  <rect x="14" y="14" width="292" height="292" rx="44" fill="none" stroke="#23252a" stroke-width="5"/>
+</svg>

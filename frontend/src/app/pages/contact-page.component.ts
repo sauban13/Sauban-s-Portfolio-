@@ -11,7 +11,7 @@ import { I18nService } from '../services/i18n.service';
   template: `
     <div class="contact-wrap">
       <section class="intro-card adesivo">
-        <img src="/assets/sauban-avatar.svg" alt="Sauban Adil Khan" class="avatar">
+        <img src="assets/sauban-avatar.svg" alt="Sauban Adil Khan" class="avatar">
         <div>
           <span class="pillola pillola-gialla">Open to Software Engineer Roles &amp; Collaborations</span>
           <h1>Let's build something great together</h1>

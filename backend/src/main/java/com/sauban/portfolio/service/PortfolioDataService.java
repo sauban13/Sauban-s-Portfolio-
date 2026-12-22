@@ -63,7 +63,7 @@ public class PortfolioDataService {
                 "Java Full Stack Developer based in Bengaluru, India with a B.Tech in Computer Science from RVSCET Jamshedpur (2022–2026) and Full Stack internship experience at KodNest Technologies. I craft reliable Spring Boot APIs, Angular & TypeScript interfaces, and AI-powered web applications.",
                 "Bengaluru, India",
                 "🎯",
-                "/assets/sauban-avatar.svg",
+                "assets/sauban-avatar.svg",
                 "https://github.com/sauban13",
                 "https://www.linkedin.com/in/sauban-adil-khan-433114256",
                 List.of(
@@ -89,7 +89,7 @@ public class PortfolioDataService {
                         List.of("Java", "Spring Boot", "Spring AI", "MySQL", "Spring Security", "Docker", "JavaScript", "Maven"),
                         "https://github.com/sauban13/Resume-Analyser-",
                         null,
-                        "/assets/project-resume-analyser.svg",
+                        "assets/project-resume-analyser.svg",
                         "#1e5ba8",
                         "RA",
                         List.of(
@@ -115,7 +115,7 @@ public class PortfolioDataService {
                         List.of("Angular", "TypeScript", "Three.js", "Java", "Spring Boot", "REST API", "HTML", "CSS"),
                         "https://github.com/sauban13",
                         null,
-                        "/assets/project-portfolio-3d.svg",
+                        "assets/project-portfolio-3d.svg",
                         "#edb32a",
                         "SP",
                         List.of(
@@ -140,7 +140,7 @@ public class PortfolioDataService {
                         List.of("React", "Node.js", "Express", "MongoDB", "Stripe", "TailwindCSS", "JWT"),
                         "https://github.com/sauban13/Desi-Etsy-",
                         null,
-                        "/assets/project-desi-etsy.svg",
+                        "assets/project-desi-etsy.svg",
                         "#e2661b",
                         "DE",
                         List.of(
@@ -165,7 +165,7 @@ public class PortfolioDataService {
                         List.of("React", "TypeScript", "Firebase", "TailwindCSS", "Vite", "Vercel"),
                         "https://github.com/sauban13/Certificate-Verification-System-",
                         "https://certificate-verification-system-eight.vercel.app/",
-                        "/assets/project-certificate-verifier.svg",
+                        "assets/project-certificate-verifier.svg",
                         "#22744a",
                         "CV",
                         List.of(
@@ -190,7 +190,7 @@ public class PortfolioDataService {
                         List.of("JavaScript", "HTML", "CSS"),
                         "https://github.com/sauban13/connect-4Dot-game",
                         null,
-                        "/assets/project-connect4.svg",
+                        "assets/project-connect4.svg",
                         "#1e5ba8",
                         "C4",
                         List.of(
@@ -214,7 +214,7 @@ public class PortfolioDataService {
                         List.of("HTML", "CSS", "JavaScript"),
                         "https://github.com/sauban13/Blog-website",
                         null,
-                        "/assets/project-blog.svg",
+                        "assets/project-blog.svg",
                         "#e2661b",
                         "BW",
                         List.of(
@@ -238,7 +238,7 @@ public class PortfolioDataService {
                         List.of("JavaScript", "MongoDB", "HTML", "CSS"),
                         "https://github.com/sauban13/Registration-form",
                         null,
-                        "/assets/project-auth.svg",
+                        "assets/project-auth.svg",
                         "#22744a",
                         "RF",
                         List.of(
@@ -262,7 +262,7 @@ public class PortfolioDataService {
                         List.of("Java"),
                         "https://github.com/sauban13/ATM-Interface",
                         null,
-                        "/assets/project-java-atm.svg",
+                        "assets/project-java-atm.svg",
                         "#1e5ba8",
                         "AT",
                         List.of(
@@ -286,7 +286,7 @@ public class PortfolioDataService {
                         List.of("C"),
                         "https://github.com/sauban13/Contact-management",
                         null,
-                        "/assets/project-c-contacts.svg",
+                        "assets/project-c-contacts.svg",
                         "#23252a",
                         "CM",
                         List.of(
@@ -310,7 +310,7 @@ public class PortfolioDataService {
                         List.of("Java"),
                         "https://github.com/sauban13/Temperature-converter",
                         null,
-                        "/assets/project-temp.svg",
+                        "assets/project-temp.svg",
                         "#e2661b",
                         "TC",
                         List.of(
@@ -334,7 +334,7 @@ public class PortfolioDataService {
                         List.of("HTML", "CSS", "JavaScript"),
                         "https://github.com/sauban13/To-Do-List",
                         null,
-                        "/assets/project-todo.svg",
+                        "assets/project-todo.svg",
                         "#edb32a",
                         "TD",
                         List.of(

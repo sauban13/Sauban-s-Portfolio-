@@ -8,7 +8,7 @@ export const FALLBACK_PROFILE: Profile = {
   bio: 'Java Full Stack Developer based in Bengaluru, India with a B.Tech in Computer Science from RVSCET Jamshedpur (2022–2026) and Full Stack internship experience at KodNest Technologies. I craft reliable Spring Boot APIs, Angular & TypeScript interfaces, and AI-powered web applications.',
   location: 'Bengaluru, India',
   statusEmoji: '🎯',
-  avatarUrl: '/assets/sauban-avatar.svg',
+  avatarUrl: 'assets/sauban-avatar.svg',
   githubUrl: 'https://github.com/sauban13',
   linkedinUrl: 'https://www.linkedin.com/in/sauban-adil-khan-433114256',
   socials: [
@@ -71,7 +71,7 @@ export const FALLBACK_PROJECTS: Project[] = [
     technologies: ['Java', 'Spring Boot', 'Spring AI', 'MySQL', 'Spring Security', 'Docker', 'JavaScript', 'Maven'],
     githubUrl: 'https://github.com/sauban13/Resume-Analyser-',
     liveUrl: null,
-    coverImage: '/assets/project-resume-analyser.svg',
+    coverImage: 'assets/project-resume-analyser.svg',
     badgeColor: '#1e5ba8',
     monogram: 'RA',
     highlights: [
@@ -97,7 +97,7 @@ export const FALLBACK_PROJECTS: Project[] = [
     technologies: ['Angular', 'TypeScript', 'Three.js', 'Java', 'Spring Boot', 'REST API', 'HTML', 'CSS'],
     githubUrl: 'https://github.com/sauban13',
     liveUrl: null,
-    coverImage: '/assets/project-portfolio-3d.svg',
+    coverImage: 'assets/project-portfolio-3d.svg',
     badgeColor: '#edb32a',
     monogram: 'SP',
     highlights: [
@@ -122,7 +122,7 @@ export const FALLBACK_PROJECTS: Project[] = [
     technologies: ['React', 'Node.js', 'Express', 'MongoDB', 'Stripe', 'TailwindCSS', 'JWT'],
     githubUrl: 'https://github.com/sauban13/Desi-Etsy-',
     liveUrl: null,
-    coverImage: '/assets/project-desi-etsy.svg',
+    coverImage: 'assets/project-desi-etsy.svg',
     badgeColor: '#e2661b',
     monogram: 'DE',
     highlights: [
@@ -147,7 +147,7 @@ export const FALLBACK_PROJECTS: Project[] = [
     technologies: ['React', 'TypeScript', 'Firebase', 'TailwindCSS', 'Vite', 'Vercel'],
     githubUrl: 'https://github.com/sauban13/Certificate-Verification-System-',
     liveUrl: 'https://certificate-verification-system-eight.vercel.app/',
-    coverImage: '/assets/project-certificate-verifier.svg',
+    coverImage: 'assets/project-certificate-verifier.svg',
     badgeColor: '#22744a',
     monogram: 'CV',
     highlights: [
@@ -172,7 +172,7 @@ export const FALLBACK_PROJECTS: Project[] = [
     technologies: ['JavaScript', 'HTML', 'CSS'],
     githubUrl: 'https://github.com/sauban13/connect-4Dot-game',
     liveUrl: null,
-    coverImage: '/assets/project-connect4.svg',
+    coverImage: 'assets/project-connect4.svg',
     badgeColor: '#1e5ba8',
     monogram: 'C4',
     highlights: [
@@ -196,7 +196,7 @@ export const FALLBACK_PROJECTS: Project[] = [
     technologies: ['HTML', 'CSS', 'JavaScript'],
     githubUrl: 'https://github.com/sauban13/Blog-website',
     liveUrl: null,
-    coverImage: '/assets/project-blog.svg',
+    coverImage: 'assets/project-blog.svg',
     badgeColor: '#e2661b',
     monogram: 'BW',
     highlights: [
@@ -220,7 +220,7 @@ export const FALLBACK_PROJECTS: Project[] = [
     technologies: ['JavaScript', 'MongoDB', 'HTML', 'CSS'],
     githubUrl: 'https://github.com/sauban13/Registration-form',
     liveUrl: null,
-    coverImage: '/assets/project-auth.svg',
+    coverImage: 'assets/project-auth.svg',
     badgeColor: '#22744a',
     monogram: 'RF',
     highlights: [
@@ -244,7 +244,7 @@ export const FALLBACK_PROJECTS: Project[] = [
     technologies: ['Java'],
     githubUrl: 'https://github.com/sauban13/ATM-Interface',
     liveUrl: null,
-    coverImage: '/assets/project-java-atm.svg',
+    coverImage: 'assets/project-java-atm.svg',
     badgeColor: '#1e5ba8',
     monogram: 'AT',
     highlights: [
@@ -268,7 +268,7 @@ export const FALLBACK_PROJECTS: Project[] = [
     technologies: ['C'],
     githubUrl: 'https://github.com/sauban13/Contact-management',
     liveUrl: null,
-    coverImage: '/assets/project-c-contacts.svg',
+    coverImage: 'assets/project-c-contacts.svg',
     badgeColor: '#23252a',
     monogram: 'CM',
     highlights: [
@@ -292,7 +292,7 @@ export const FALLBACK_PROJECTS: Project[] = [
     technologies: ['Java'],
     githubUrl: 'https://github.com/sauban13/Temperature-converter',
     liveUrl: null,
-    coverImage: '/assets/project-temp.svg',
+    coverImage: 'assets/project-temp.svg',
     badgeColor: '#e2661b',
     monogram: 'TC',
     highlights: [
@@ -316,7 +316,7 @@ export const FALLBACK_PROJECTS: Project[] = [
     technologies: ['HTML', 'CSS', 'JavaScript'],
     githubUrl: 'https://github.com/sauban13/To-Do-List',
     liveUrl: null,
-    coverImage: '/assets/project-todo.svg',
+    coverImage: 'assets/project-todo.svg',
     badgeColor: '#edb32a',
     monogram: 'TD',
     highlights: [

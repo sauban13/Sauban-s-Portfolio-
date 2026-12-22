@@ -36,7 +36,7 @@ import { PortfolioWorldEngine } from '../three/portfolio-world.engine';
         <section class="partenza" [class.works-hero]="currentWorld() === 'works'">
           @if (currentWorld() === 'works') {
             <div class="avatar-chip adesivo">
-              <img src="/assets/sauban-avatar.svg" alt="Sauban Adil Khan avatar">
+              <img src="assets/sauban-avatar.svg" alt="Sauban Adil Khan avatar">
               <div class="chip-meta">
                 <strong>Sauban Adil Khan</strong>
                 <span>Java · Spring Boot · Angular · TS</span>

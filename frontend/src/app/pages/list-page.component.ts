@@ -14,7 +14,7 @@ import { Project } from '../models/portfolio.models';
     <div class="page-wrap">
       <!-- Profile Intro Sticker Card with Sauban's Custom Avatar -->
       <section class="profile-hero adesivo">
-        <img src="/assets/sauban-avatar.svg" alt="Sauban Adil Khan avatar" class="profile-avatar">
+        <img src="assets/sauban-avatar.svg" alt="Sauban Adil Khan avatar" class="profile-avatar">
         <div class="profile-copy">
           <div class="badges-row">
             <span class="pillola pillola-gialla">{{ api.profile().statusEmoji }} {{ api.profile().location }}</span>

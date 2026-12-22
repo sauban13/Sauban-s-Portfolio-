@@ -14,7 +14,7 @@ import { I18nService } from '../services/i18n.service';
       <div class="dialog-card adesivo" (click)="$event.stopPropagation()">
         <div class="dialog-head">
           <div class="head-left">
-            <img src="/assets/sauban-avatar.svg" alt="Sauban avatar" class="head-avatar">
+            <img src="assets/sauban-avatar.svg" alt="Sauban avatar" class="head-avatar">
             <div>
               <div class="eyebrow">SAUBAN ADIL KHAN</div>
               <h2>{{ i18n.t().writeToMe }}</h2>

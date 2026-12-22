@@ -1,6 +1,8 @@
 # Sauban Adil Khan — Interactive 3D Full-Stack Portfolio
 Built with **Angular 22 + TypeScript + Three.js** on the frontend and a **Java 17 + Spring Boot 3.4** REST API on the backend.
 
+LIVE LINK:- https://sauban13.github.io/Sauban-s-Portfolio-/
+
 ## Highlights
 - **Custom Avatar (2D SVG + Procedural 3D Three.js):** Styled directly after Sauban's GitHub profile photo (`github.com/sauban13`) — wavy middle-parted dark hair, black double-bridge rectangular glasses, trimmed jawline beard, and navy windowpane-check collared shirt (plus diving mask/snorkel underwater & `"SAUBAN 13"` striped jersey ashore!).
 - **Three Interactive 3D Worlds:**

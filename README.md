@@ -1,6 +1,5 @@
 # Sauban Adil Khan — Interactive 3D Full-Stack Portfolio
-
-A playful neobrutalist sticker-book portfolio modeled after [alessiobiscotto.com/en/](https://alessiobiscotto.com/en/), rebuilt with **Angular 22 + TypeScript + Three.js** on the frontend and a **Java 17 + Spring Boot 3.4** REST API on the backend.
+Built with **Angular 22 + TypeScript + Three.js** on the frontend and a **Java 17 + Spring Boot 3.4** REST API on the backend.
 
 ## Highlights
 - **Custom Avatar (2D SVG + Procedural 3D Three.js):** Styled directly after Sauban's GitHub profile photo (`github.com/sauban13`) — wavy middle-parted dark hair, black double-bridge rectangular glasses, trimmed jawline beard, and navy windowpane-check collared shirt (plus diving mask/snorkel underwater & `"SAUBAN 13"` striped jersey ashore!).
